@@ -3,81 +3,228 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Afaliva26 Consulting LLC​</title>
+    <title>Afaliva26 Consulting LLC</title>
+    <meta
+      name="description"
+      content="Consulting, education and asset management for sport entities, federations, organising committees and investors."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="./styles.css" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <div class="shell">
-      <header class="site-header">
-        <a class="wordmark" href="#">Afaliva26 Consulting LLC​</a>
-      </header>
+    <header class="site-header" id="top">
+      <div class="shell grid">
+        <a class="wordmark" href="#top">Afaliva26 <span>Consulting</span></a>
+        <p class="tagline">Sport governance, sport law and investment</p>
+        <nav class="site-nav" aria-label="Main">
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="btn btn--dark site-header__cta" href="#contact"
+          >Book a consultation</a
+        >
+      </div>
+    </header>
 
+    <main>
       <section class="hero">
-        <h1>
-          <span class="rule"></span>
-          Consulting company dedicated to render services in three main areas
-        </h1>
+        <div class="shell grid">
+          <h1 class="display hero__title">
+            Strategy, law &amp; capital for sport<span class="accent">.</span>
+          </h1>
+          <p class="label hero__label">(00) Introduction</p>
+          <p class="hero__intro">
+            Afaliva26 Consulting is dedicated to render services in three main
+            areas: consulting, education and the management of assets.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--accent" href="#contact">
+              Book a consultation
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M7 17L17 7" />
+                <path d="M8 7h9v9" />
+              </svg>
+            </a>
+            <a class="btn btn--outline" href="#services">
+              Our services
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M12 5v14" />
+                <path d="M6 13l6 6 6-6" />
+              </svg>
+            </a>
+          </div>
+          <figure class="hero__figure">
+            <img
+              src="https://images.unsplash.com/photo-1761867660758-f79bbb37ea77?auto=format&fit=crop&w=2400&q=80"
+              alt="Empty athletics stadium with a running track around a green field"
+              width="2400"
+              height="1050"
+              fetchpriority="high"
+            />
+            <figcaption>
+              <span>Fig. 01</span>
+            </figcaption>
+          </figure>
+        </div>
       </section>
 
-      <main class="areas">
-            <!-- Area 1 -->
-            <article class="area">
-                <div class="area-body">
-                <h2>Consulting for sport entities</h2>
-                <ul>
-                    <li>Creation and definition of strategic plans.</li>
-                    <li>Corporate legal structuring, with particular focus on the internationalisation of services.</li>
-                    <li>Legal governance consultancy.</li>
-                    <li>Dispute resolution before sport judicial bodies, including the CAS and other sport arbitration bodies.</li>
-                    <li>Compliance services.</li>
-                    <li>Preparation of bids for sport events, including the Olympic and Continental Games.</li>
-                </ul>
-                </div>
+      <section class="section" id="services">
+        <div class="shell">
+          <div class="grid section__head">
+            <p class="label">(01) Services</p>
+            <h2 class="section__title">Three areas of practice.</h2>
+          </div>
+
+          <div class="areas">
+            <article class="area grid">
+              <p class="area__index">01</p>
+              <h3 class="area__title">Consulting for sport entities</h3>
+              <ul class="area__list">
+                <li>Creation and definition of strategic plans.</li>
+                <li>
+                  Corporate legal structuring, with particular focus on the
+                  internationalisation of services.
+                </li>
+                <li>Legal governance consultancy.</li>
+                <li>
+                  Dispute resolution before sport judicial bodies, including the
+                  CAS and other sport arbitration bodies.
+                </li>
+                <li>Compliance services.</li>
+                <li>
+                  Preparation of bids for sport events, including the Olympic
+                  and Continental Games.
+                </li>
+              </ul>
+              <img
+                class="area__image"
+                src="https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&fit=crop&w=1000&q=80"
+                alt="Oval wooden boardroom table surrounded by chairs"
+                width="1000"
+                height="750"
+                loading="lazy"
+              />
+              <a class="area__link" href="#contact">
+                Discuss a project
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M7 17L17 7" />
+                  <path d="M8 7h9v9" />
+                </svg>
+              </a>
             </article>
 
-            <!-- Area 2 -->
-            <article class="area">
-                <div class="area-body">
-                <h2>Education services</h2>
-                <ul>
-                    <li>Courses on the management of sport entities, national federations, international federations and organising committees.</li>
-                    <li>Courses on sport law.</li>
-                    <li>Courses on the organisation of sport structures at national and international level.</li>
-                    <li>Courses delivered at universities and academies.</li>
-                    <li>Seminars and online courses.</li>
-                </ul>
-                </div>
+            <article class="area grid">
+              <p class="area__index">02</p>
+              <h3 class="area__title">Education services</h3>
+              <ul class="area__list">
+                <li>
+                  Courses on the management of sport entities, national
+                  federations, international federations and organising
+                  committees.
+                </li>
+                <li>Courses on sport law.</li>
+                <li>
+                  Courses on the organisation of sport structures at national
+                  and international level.
+                </li>
+                <li>Courses delivered at universities and academies.</li>
+                <li>Seminars and online courses.</li>
+              </ul>
+              <img
+                class="area__image"
+                src="https://images.pexels.com/photos/207691/pexels-photo-207691.jpeg?auto=compress&cs=tinysrgb&w=1000"
+                alt="Empty lecture hall with wooden seats and a large blackboard"
+                width="1000"
+                height="750"
+                loading="lazy"
+              />
+              <a class="area__link" href="#contact">
+                Ask about a course
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M7 17L17 7" />
+                  <path d="M8 7h9v9" />
+                </svg>
+              </a>
             </article>
 
-            <!-- Area 3 -->
-            <article class="area">
-                <div class="area-body">
-                <h2>Management of assets</h2>
-                <ul>
-                    <li>Management of the assets of sport entities, and advice on how best to invest them.</li>
-                    <li>Venture capital advisory.</li>
-                    <li>Advice for sponsors and companies seeking to invest in sport, on the products available to them.</li>
-                </ul>
-                </div>
+            <article class="area grid">
+              <p class="area__index">03</p>
+              <h3 class="area__title">Management of assets</h3>
+              <ul class="area__list">
+                <li>
+                  Management of the assets of sport entities, and advice on how
+                  best to invest them.
+                </li>
+                <li>Venture capital advisory.</li>
+                <li>
+                  Advice for sponsors and companies seeking to invest in sport,
+                  on the products available to them.
+                </li>
+              </ul>
+              <img
+                class="area__image"
+                src="https://images.pexels.com/photos/7947741/pexels-photo-7947741.jpeg?auto=compress&cs=tinysrgb&w=1000"
+                alt="Printed stock report with market trend charts"
+                width="1000"
+                height="750"
+                loading="lazy"
+              />
+              <a class="area__link" href="#contact">
+                Talk about investing in sport
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M7 17L17 7" />
+                  <path d="M8 7h9v9" />
+                </svg>
+              </a>
             </article>
-       </main>
-    </div>
+          </div>
+        </div>
+      </section>
 
-    <footer class="site-footer" id="contact">
-      <div class="shell">
-        <div class="footer-grid">
-            <div class="footer-base">
-            <span
-                >© <span id="year">2026</span> Afaliva26 Consulting LLC. All rights
-                reserved.</span
-            >
-            </div>
+      <section class="contact" id="contact">
+        <div class="shell grid">
+          <p class="label contact__label">(03) Contact</p>
+          <h2 class="display contact__title">Let’s talk.</h2>
+          <p class="contact__text">
+            Planning a bid, a restructure or an investment in sport? Tell us
+            what you need.
+          </p>
+          <div class="contact__email">
+            <span class="label">Email</span>
+            <a href="mailto:[EMAIL ADDRESS]">[EMAIL ADDRESS]</a>
+          </div>
+          <div class="contact__cta">
+            <a class="btn btn--dark" href="mailto:[EMAIL ADDRESS]">
+              Book a consultation
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M7 17L17 7" />
+                <path d="M8 7h9v9" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell grid">
+        <span class="site-footer__copy"
+          >© <span id="year">2026</span> Afaliva26 Consulting LLC. All rights
+          reserved.</span
+        >
+        <span class="site-footer__place">Madrid, Spain</span>
+        <a class="site-footer__top" href="#top">
+          Back to top
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M12 19V5" />
+            <path d="M6 11l6-6 6 6" />
+          </svg>
+        </a>
       </div>
     </footer>
 
